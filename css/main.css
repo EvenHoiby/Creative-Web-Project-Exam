@@ -1,0 +1,128 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0ebe2;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #B0926A;
+    position: fixed;
+    width: 100%;
+    padding: 5px 0;
+    z-index: 10;
+}
+#logoText {
+    color: #f0ebe2;
+    text-decoration: none;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 0;
+}
+header ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-right: 10px;
+    flex-wrap: wrap;
+}
+header ul li {
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+.navText {
+    color: #f0ebe2;
+    text-decoration: none;
+    margin: 0;
+    padding: 5px;
+    background-color: #a47e60;
+    border-radius: 25px;
+}
+.navText[aria-current="page"] {
+    background-color: #ce1717;
+}
+a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+header a:hover, header a:focus {
+    transform: scale(1.1);
+}
+
+
+
+main {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+    padding-top: 100px;
+    gap: 20px;
+}
+#redLine {
+    width: 6px;
+    height: 1500px;
+    border-radius: 3px;
+    background-color: #ce1717;
+    box-shadow: 0 0 12px #c0392b59;
+}
+.point {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: #c0392b;
+    border: 4px solid #f0ebe2;
+    box-shadow:
+        0 0 0 2px #7b1e1e,
+        0 4px 10px #c0392b59;
+}
+.buttonStyle {
+    background-color: #B0926A;
+    color: #f0ebe2;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 90px;
+    height: 30px;
+    border: 2px solid #B0926A;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px #00000033;
+    text-decoration: none;
+    text-align: center;
+    line-height: 30px;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+.buttonStyle:hover, .buttonStyle:focus{
+    background-color: #f0ebe2;
+    color: #B0926A;
+    transform: translateY(-2px);
+}
+
+
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #B0926A;
+}
+footer p {
+    color: #f0ebe2;
+}

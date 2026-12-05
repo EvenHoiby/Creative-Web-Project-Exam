@@ -1,0 +1,125 @@
+body {
+    overflow-x: hidden;
+}
+
+#point1 {
+    top: 300px;
+}
+#point2 {
+    top: 650px;
+}
+#point3 {
+    top: 1000px;
+}
+#point4 {
+    top: 1350px;
+}
+
+#endPicture {
+    width: 220px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ce1717;
+    margin-top: -22px;
+    margin-bottom: 100px;
+    box-shadow: 0 0 25px #c0392b59;
+}
+
+.card {
+    position: absolute;
+    width: 320px;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #fffaf2;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px #00000030;
+}
+.card img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+.card h2 {
+    margin: 10px 0 0;
+    font-size: 16px;
+    color: #7b1e1e;
+}
+#lastCardText {
+    margin: 0;
+}
+.cardText {
+    margin: 0;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease;
+}
+.card:hover img {
+    transform: scale(1.05);
+}
+.card:hover .cardText {
+    max-height: 200px;
+    opacity: 1;
+    margin-top: 8px;
+}
+
+.left {
+    right: calc(50% + 40px);
+    animation: flyFromLeft linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 400px;
+}
+.right {
+    left: calc(50% + 40px);
+    animation: flyFromRight linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 400px;
+}
+
+#card1 {
+    top: 180px;
+}
+#card2 {
+    top: 520px;
+}
+#card3 {
+    top: 910px;
+}
+#card4 {
+    top: 1190px;
+}
+#card5 {
+    top: 1680px;
+    left: calc(50% + 140px);
+}
+
+@keyframes flyFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-200px);
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes flyFromRight {
+    0% {
+        opacity: 0;
+        transform: translateX(200px);
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

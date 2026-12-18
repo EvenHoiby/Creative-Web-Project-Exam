@@ -1,6 +1,8 @@
 # KreativWebProsjektEksamen
 My part of the group project exam in Creative Web Project, Kristiania University, fall 2026.
 
+**View it here:** [evenhoiby.github.io/Creative-Web-Project-Exam](https://evenhoiby.github.io/Creative-Web-Project-Exam/)
+
 The project was a website about Edvard Munch made by a group of 6 people. Munch's career was split into 6 periods, and each person made a page for one period. Only HTML and CSS were allowed, no JavaScript.
 
 This is my page, "Livskveld", covering 1934-1944. It's a timeline where the paintings fly in from the sides as you scroll, and the text about each painting appears when you hover over the card.
